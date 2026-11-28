@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zamonaviy va qulay mebellar — Mebel House." />
+  <title>Mebel House | Zamonaviy mebellar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">✦ Uyingizga zamonaviy ko‘rinish bering · Yetkazib berish mavjud</div>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-mark">M</span> mebel<span>house.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+    <nav id="navMenu">
+      <a href="#home">Bosh sahifa</a><a href="#products">Mebellar</a><a href="#services">Xizmatlar</a><a href="#about">Biz haqimizda</a><a href="#contact">Aloqa</a>
+    </nav>
+    <a class="header-order" href="#products">Katalogni ko‘rish <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> QULAYLIK VA NAZOKAT BIR JOYDA</p>
+        <h1>Uyingizga mos<br><em>go‘zal mebellar.</em></h1>
+        <p class="hero-text">Har bir xona uchun did bilan tanlangan zamonaviy mebellar. Sifat, qulaylik va chiroyli dizayn — barchasi bir joyda.</p>
+        <div class="hero-actions"><a class="btn-primary" href="#products">Katalogni ko‘rish <span>→</span></a><a class="text-link" href="#about">Biz haqimizda</a></div>
+        <div class="hero-stats"><div><strong>100+</strong><small>mamnun mijoz</small></div><i></i><div><strong>25+</strong><small>mebel modeli</small></div><i></i><div><strong>3 yil</strong><small>tajriba</small></div></div>
+      </div>
+      <div class="hero-visual"><div class="hero-image"></div><div class="floating-note"><span>✦</span><div><b>Yangi kolleksiya</b><small>2026 · Minimal design</small></div></div><div class="round-stamp">MAKING<br>HOME<br>BEAUTIFUL</div></div>
+    </section>
+
+    <section class="products section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">BIZNING KATALOG</p><h2>Ommabop <em>mebellar</em></h2></div><p>Uyingiz uchun qulay va zamonaviy tanlovlar. Narxlar namunaviy, yakuniy narxni buyurtma paytida aniqlashtiring.</p></div>
+      <div class="filters" id="filters"><button class="filter active" data-filter="all">Barchasi</button><button class="filter" data-filter="sofa">Divanlar</button><button class="filter" data-filter="chair">Kreslolar</button><button class="filter" data-filter="table">Stollar</button><button class="filter" data-filter="bed">Yotoqxona</button><button class="filter" data-filter="storage">Shkaflar</button></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="sofa"><div class="product-image"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900" alt=""/><span class="tag">TOP</span><button class="quick-order" data-product="Luna divan">Buyurtma ↗</button></div><div class="product-info"><div><h3>Luna divan</h3><p>Yumshoq mato · 3 kishilik</p></div><strong>4 800 000 so‘m</strong></div></article>
+        <article class="product-card" data-category="chair"><div class="product-image"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=900" alt="Zamonaviy kreslo"/><button class="quick-order" data-product="Nord kreslo">Buyurtma ↗</button></div><div class="product-info"><div><h3>Nord kreslo</h3><p>Yog‘och oyoq · Minimalizm</p></div><strong>1 650 000 so‘m</strong></div></article>
+        <article class="product-card" data-category="table"><div class="product-image"><img src="https://images.unsplash.com/photo-1499933374294-4584851497cc?w=900" alt="Yog‘och ovqatlanish stoli"/><span class="tag tag-new">YANGI</span><button class="quick-order" data-product="Oak ovqat stoli">Buyurtma ↗</button></div><div class="product-info"><div><h3>Oak ovqat stoli</h3><p>Tabiiy yog‘och · 4 kishilik</p></div><strong>2 900 000 so‘m</strong></div></article>
+        <article class="product-card" data-category="bed"><div class="product-image"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900" alt="Zamonaviy yotoqxona"/><button class="quick-order" data-product="Cloud karavot">Buyurtma ↗</button></div><div class="product-info"><div><h3>Cloud karavot</h3><p>Ikki kishilik · Yumshoq bosh qism</p></div><strong>5 200 000 so‘m</strong></div></article>
+        <article class="product-card" data-category="sofa"><div class="product-image"><img src="https://images.unsplash.com/photo-1550254478-ensa4f9e8b8f?w=900" alt="Zamonaviy divan"/><button class="quick-order" data-product="Milo mini divan">Buyurtma ↗</button></div><div class="product-info"><div><h3>Milo mini divan</h3><p>Ixcham · Zamonaviy dizayn</p></div><strong>3 750 000 so‘m</strong></div></article>
+        <article class="product-card" data-category="table"><div class="product-image"><img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=900" alt="Kofe stoli"/><button class="quick-order" data-product="Line kofe stoli">Buyurtma ↗</button></div><div class="product-info"><div><h3>Line kofe stoli</h3><p>Ixcham · Mehmonxona uchun</p></div><strong>980 000 so‘m</strong></div></article>
+        <article class="product-card" data-category="chair"><div class="product-image"><img src="https://images.unsplash.com/photo-1598300056393-4aac492f4344?w=900" alt="Soft Lounge kreslo" loading="lazy"/><span class="tag tag-new">YANGI</span><button class="quick-order" data-product="Soft Lounge kreslo">Buyurtma ↗</button></div><div class="product-info"><div><h3>Soft Lounge kreslo</h3><p>Yumshoq o‘rindiq · Dam olish uchun</p></div><strong>2 100 000 so‘m</strong></div></article>
+        <article class="product-card" data-category="storage"><div class="product-image"><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=900" alt="Modern kiyim shkafi" loading="lazy"/><button class="quick-order" data-product="Modern kiyim shkafi">Buyurtma ↗</button></div><div class="product-info"><div><h3>Modern shkaf</h3><p>Keng saqlash joyi · 3 eshikli</p></div><strong>3 600 000 so‘m</strong></div></article>
+        <article class="product-card" data-category="bed"><div class="product-image"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900" alt="Comfort yotoqxona to‘plami" loading="lazy"/><button class="quick-order" data-product="Comfort yotoqxona to‘plami">Buyurtma ↗</button></div><div class="product-info"><div><h3>Comfort to‘plam</h3><p>Karavot va tumba · Zamonaviy uslub</p></div><strong>6 400 000 so‘m</strong></div></article>
+
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-heading"><div><p class="eyebrow">SIZ UCHUN QULAYLIK</p><h2>Bizning <em>xizmatlar</em></h2></div><p>Buyurtma berishdan boshlab uyingizga yetkazishgacha yordam beramiz.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><span>01</span><div class="service-icon">✦</div><h3>Maslahat va tanlov</h3><p>Xona o‘lchami, rang va uslubingizga mos mebel tanlashda yordam beramiz.</p></article>
+        <article class="service-card"><span>02</span><div class="service-icon">⌂</div><h3>Yetkazib berish</h3><p>Yetkazib berish hududi va muddatini buyurtma vaqtida kelishib olamiz.</p></article>
+        <article class="service-card"><span>03</span><div class="service-icon">✓</div><h3>Buyurtma asosida</h3><p>Ayrim mebellar uchun o‘lcham, rang va materialni kelishish mumkin.</p></article>
+      </div>
+    </section>
+
+    <section class="about section" id="about"><div class="about-photo"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200" alt="Did bilan jihozlangan zamonaviy xona"/><div class="photo-caption">SODDA. CHIROYLI. QULAY.</div></div><div class="about-copy"><p class="eyebrow">NIMA UCHUN BIZ?</p><h2>Har bir detalda<br><em>e’tibor va sifat.</em></h2><p class="about-text">Mebel House — uyingizni yanada shinam qilishga yordam beradigan mebel kolleksiyasi. Biz zamonaviy dizayn, kundalik qulaylik va puxta ishlangan detallarga ahamiyat beramiz.</p><div class="benefit"><span>01</span><div><b>Sifatli materiallar</b><p>Uzoq muddat foydalanish uchun tanlangan materiallar.</p></div></div><div class="benefit"><span>02</span><div><b>Zamonaviy dizayn</b><p>Har xil interyerga mos, didli va sodda ko‘rinish.</p></div></div><div class="benefit"><span>03</span><div><b>Buyurtma asosida</b><p>O‘lcham va rang bo‘yicha kelishish imkoniyati.</p></div></div></div></section>
+
+    <section class="contact section" id="contact"><div><p class="eyebrow">BIZ BILAN BOG‘LANING</p><h2>Yangi uyingizni<br><em>birga bezaymiz.</em></h2><p class="contact-text">Mebel haqida savolingiz bormi? WhatsApp orqali yozing — sizga yordam beramiz.</p><a class="btn-light" id="contactWhatsapp" href="#">WhatsApp orqali bog‘lanish <span>↗</span></a></div><div class="contact-art"><div class="art-circle">YOUR<br>HOME<br>YOUR STYLE</div><span class="art-star">✳</span></div></section>
+  </main>
+  <footer><a class="logo" href="#home"><span class="logo-mark">M</span> mebel<span>house.</span></a><p>© 2026 Mebel House. Barcha huquqlar himoyalangan.</p><a href="#home">Yuqoriga ↑</a></footer>
+  <a class="whatsapp-float" id="floatingWhatsapp" href="#" aria-label="WhatsApp orqali yozish" title="WhatsApp orqali yozish">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.38L3.4 28.6l6.37-1.67A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-2 0-3.95-.54-5.65-1.56l-.4-.24-3.78.99 1.01-3.68-.26-.42a10.35 10.35 0 1 1 9.08 4.91Zm5.68-7.75c-.31-.16-1.83-.9-2.11-1-.28-.1-.49-.16-.7.16-.2.31-.8 1-1 1.2-.18.2-.36.23-.67.08-.31-.16-1.3-.48-2.48-1.52-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.64.14-.14.31-.36.46-.54.16-.18.21-.31.31-.52.1-.2.05-.39-.03-.54-.08-.16-.7-1.68-.96-2.3-.25-.6-.51-.52-.7-.53h-.6c-.2 0-.54.08-.82.39-.28.31-1.08 1.05-1.08 2.56s1.1 2.97 1.25 3.18c.16.2 2.16 3.3 5.23 4.62.73.31 1.3.5 1.75.64.74.23 1.41.2 1.94.12.6-.09 1.83-.75 2.09-1.48.26-.73.26-1.36.18-1.49-.08-.13-.28-.2-.59-.36Z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+  <script src="script.js"></script>
+</body>
+</html>
